@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bb502d40d4277ff4987a88c70d069f4c, type: 3}
+  m_Name: Brush0
+  m_EditorClassIdentifier: 
+  _name: Brush0
+  icon: {fileID: -3076914300643611214, guid: 1342d29998be923428bfa7ad731c49b0, type: 3}
+  isDefaultAction_: 0
+  _brushIcon: {fileID: -945091782680248160, guid: 4c0c5fc271709424f8463e1980ce5544, type: 3}

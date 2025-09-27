@@ -1,0 +1,12 @@
+fileFormatVersion: 2
+guid: f62bcd41a90948848b3bb25a874eae37
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - soundEffect: {fileID: 8300000, guid: 4d9d0691fc71007499682e1306e60183, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

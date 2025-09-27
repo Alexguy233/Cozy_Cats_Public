@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 25916a8abf183e743825ac01900ce0f3
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - head: {instanceID: 0}
+  - handle: {instanceID: 0}
+  - scoopClip: {fileID: 8300000, guid: 312219148d83f3446aec8bb7518df5c6, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

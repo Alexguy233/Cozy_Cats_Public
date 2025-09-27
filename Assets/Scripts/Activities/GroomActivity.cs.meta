@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: a2fec0ae8beb00248af8b466c4360483
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - brush: {instanceID: 0}
+  - progressBar: {instanceID: 0}
+  - backButton: {instanceID: 0}
+  - prefabTransform: {instanceID: 0}
+  - brushSound: {fileID: 8300000, guid: df7a94705f81d7446b0fd363de966bd0, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
